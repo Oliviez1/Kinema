@@ -1,0 +1,24 @@
+{
+  "name": "Kinéma — Tes films et séries",
+  "short_name": "Kinéma",
+  "description": "Ton carnet de suivi de films et de séries.",
+  "lang": "fr",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0e19",
+  "theme_color": "#0b0e19",
+  "categories": ["entertainment", "lifestyle"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Ma liste", "url": "./#mylist", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Planning", "url": "./#schedule", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
